@@ -1,0 +1,3 @@
+- [x] Rename function in section1.jsx from 'section1' to 'Section1'
+- [x] Rename function in section2.jsx from 'section2' to 'Section2'
+- [x] Update App.jsx to import Section1 and Section2 components and use them with uppercase names
